@@ -1,0 +1,2 @@
+ce93b58089fae5a1c7894050cd6cc9440929b558a10501fe5667bd40ba74c7fd  do400_peq_dfu.bin
+1d564831d10c86caddcdaddc1cfee8bc98d6b04a2d88b61145975783cf697dfe  sux_peq_dfu.bin
